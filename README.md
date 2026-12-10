@@ -1,29 +1,92 @@
-# Welcome to your Lovable project
+🚀 NexaAI – Multilingual AI Assistant
 
-This project was built with [Lovable](https://lovable.dev).
+NexaAI is an AI-powered multilingual web application designed to provide an interactive AI assistant experience. It is built with modern web technologies, focusing on a clean user interface and a smooth user experience.
 
-## Build with Lovable
+✨ About the Project
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+NexaAI is a project developed to explore and build applications using modern frontend technologies and AI-powered capabilities.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+🛠️ Tech Stack
 
-## Development
+- Frontend: React, TypeScript
+- Framework: TanStack Start
+- Build Tool: Vite
+- Styling: Tailwind CSS
+- Backend Services: Supabase
+- AI Integration: AI SDK / AI Gateway
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+📂 Project Structure
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+NexaAI/
+├── public/
+├── src/
+├── supabase/
+├── drizzle/
+├── .gitignore
+├── package.json
+├── README.md
+└── vite.config.ts
+
+⚙️ Getting Started
+
+Prerequisites
+
+- Node.js
+- npm
+- Git
+
+1. Clone the repository
+
+git clone https://github.com/anupdash767-sys/NexaAI.git
+
+2. Open the project folder
+
+cd NexaAI
+
+3. Install dependencies
+
+npm install
+
+4. Configure environment variables
+
+Create a ".env" file in the project root and add your own Supabase configuration:
+
+VITE_SUPABASE_PROJECT_ID=your_project_id
+VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+VITE_SUPABASE_URL=your_supabase_url
+
+Never upload your actual ".env" file or private credentials to GitHub.
+
+5. Start the development server
+
 npm run dev
-```
 
-## Built with
+🧪 Available Scripts
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+Command| Description
+"npm run dev"| Start development server
+"npm run build"| Build the application
+"npm run lint"| Run ESLint
+"npm test"| Run tests
+
+🔐 Security
+
+- Environment files are excluded using ".gitignore".
+- Keep private credentials out of the public repository.
+- Use appropriate Supabase security policies.
+
+👨‍💻 Developer
+
+Anup Kumar Dash
+
+B.Tech CSE (AI & ML) Undergraduate
+
+🔗 Project Links
+
+- GitHub Repository: "NexaAI" (https://github.com/anupdash767-sys/NexaAI)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
+
+Built with ❤️ by Anup Kumar Dash
